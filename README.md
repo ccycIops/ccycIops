@@ -1,8 +1,8 @@
 <p align="center">
-   <img src="https://files.catbox.moe/3whsmn.png"
-   [image alt](https://files.catbox.moe/3whsmn.png)
+   <img src="https://files.catbox.moe/31wssv.png"
+   [image alt](https://files.catbox.moe/31wssv.png)
     </p>
 
 <p align="center">
-　 luke + shade : @scogan 4ever ( ─ ‿ ─ )
+　 ME AND MY BF SCOTT THANK YOU @TORI @ALIM
       </p>
